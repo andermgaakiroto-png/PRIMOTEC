@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Primo Tec Empilhadeiras — assistência técnica móvel em Maringá e região. Emergência, corretiva e preventiva multimarcas." />
+    <title>Primo Tec Empilhadeiras | Assistência Técnica em Maringá e Região</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Favicon (opcional): coloque um arquivo icon-primo-tec.png na mesma pasta -->
+    <link rel="icon" href="icon-primo-tec.png" />
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <!-- Topbar -->
+    <div class="topbar">
+        <div class="container topbar__inner">
+            <div class="topbar__left">
+                <span class="pill">✅ Atendimento móvel • Maringá e região</span>
+                <span class="pill pill--soft">⚡ Emergência • Corretiva • Preventiva</span>
+            </div>
+            <div class="topbar__right">
+                <button class="ghost" id="btnTheme" aria-label="Alternar tema">🌙</button>
+                <a class="ghost" href="#contato">Contato</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="inicio">
+        <div class="container header__inner">
+            <a class="brand" href="#inicio" aria-label="Primo Tec Empilhadeiras">
+                <img class="brand__img" src="PRIMOTEC.png" alt="Logo Primo Tec Empilhadeiras" />
+            </a>
+            <div class="brand__text">
+                <strong>Primo Tec</strong>
+                <span>Empilhadeiras</span>
+            </div>
+            </a>
+
+            <nav class="nav" id="nav">
+                <a href="#servicos">Serviços</a>
+                <a href="#planos">Planos</a>
+                <a href="#processo">Como funciona</a>
+                <a href="#faq">FAQ</a>
+                <a href="#contato">Contato</a>
+            </nav>
+
+            <div class="header__actions">
+                <a class="btn btn--line" href="#contato">Solicitar atendimento</a>
+                <a class="btn btn--primary" id="btnWhatsTop" href="#" target="_blank" rel="noopener">WhatsApp</a>
+                <button class="burger" id="btnBurger" aria-label="Abrir menu" aria-expanded="false">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile menu -->
+    <div class="mobileMenu" id="mobileMenu" aria-hidden="true">
+        <div class="mobileMenu__panel">
+            <div class="mobileMenu__head">
+                <strong>Menu</strong>
+                <button class="ghost" id="btnCloseMenu" aria-label="Fechar menu">✕</button>
+            </div>
+            <a href="#servicos" class="mobileLink">Serviços</a>
+            <a href="#planos" class="mobileLink">Planos</a>
+            <a href="#processo" class="mobileLink">Como funciona</a>
+            <a href="#faq" class="mobileLink">FAQ</a>
+            <a href="#contato" class="mobileLink">Contato</a>
+            <a class="btn btn--primary mobileBtn" id="btnWhatsMenu" href="#" target="_blank" rel="noopener">Falar no WhatsApp</a>
+            <p class="muted tiny">Site pronto para clientes: objetivo é gerar confiança e conversão.</p>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="hero hero--banner">
+        <div class="hero__overlay"></div>
+
+        <div class="container hero__wrap">
+            <div class="hero__box">
+                <p class="hero__tag">Assistência Técnica • Maringá e região</p>
+                <h1>Manutenção de empilhadeiras com padrão profissional.</h1>
+                <p class="hero__sub">
+                    Atendimento móvel, diagnóstico direto e execução após aprovação. Preventiva mensal para reduzir paradas na operação.
+                </p>
+
+                <div class="hero__actions">
+                    <a class="btn btn--primary" id="btnWhatsHero" href="#" target="_blank" rel="noopener">Solicitar atendimento</a>
+                    <a class="btn btn--line" href="#servicos">Ver serviços</a>
+                </div>
+
+                <div class="hero__metrics">
+                    <div class="metric">
+                        <strong>+10 anos</strong>
+                        <span>experiência</span>
+                    </div>
+                    <div class="metric">
+                        <strong>Móvel</strong>
+                        <span>no local</span>
+                    </div>
+                    <div class="metric">
+                        <strong>Multimarcas</strong>
+                        <span>elétrica/combustão</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    >
+
+    <!-- Serviços -->
+    <section class="section" id="servicos">
+        <div class="container">
+            <div class="section__head">
+                <h2>Serviços</h2>
+                <p class="muted">Tudo com processo: diagnóstico → aprovação → execução → registro em OS.</p>
+            </div>
+
+            <div class="grid3">
+                <article class="card">
+                    <h3>⚡ Emergência (Máquina Parada)</h3>
+                    <p class="muted">Atendimento rápido para reduzir tempo de parada e retomar a operação.</p>
+                    <ul class="bullets">
+                        <li>Diagnóstico no local</li>
+                        <li>Testes elétricos e mecânicos</li>
+                        <li>Execução após aprovação</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>🛠️ Manutenção Corretiva</h3>
+                    <p class="muted">Reparos com transparência e registro do que foi feito.</p>
+                    <ul class="bullets">
+                        <li>Orçamento após diagnóstico</li>
+                        <li>Peças sob demanda</li>
+                        <li>OS para controle do cliente</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>📋 Preventiva Programada</h3>
+                    <p class="muted">Checklist + ajustes + relatório para diminuir falhas recorrentes.</p>
+                    <ul class="bullets">
+                        <li>Visita mensal</li>
+                        <li>Relatório de condições</li>
+                        <li>Prioridade no atendimento</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>🔎 Laudo de Compra (Usada)</h3>
+                    <p class="muted">Avaliação antes da compra para evitar prejuízo e “bomba”.</p>
+                    <ul class="bullets">
+                        <li>Checklist técnico</li>
+                        <li>Teste funcional</li>
+                        <li>Relatório com recomendações</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>🔌 Diagnóstico Elétrico</h3>
+                    <p class="muted">Falhas intermitentes, curto, queda de tensão e componentes.</p>
+                    <ul class="bullets">
+                        <li>Rastreamento por medição</li>
+                        <li>Correção no local quando possível</li>
+                        <li>Prevenção de reincidência</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>🏭 Rotina de Operação</h3>
+                    <p class="muted">Orientação básica para diminuir desgaste e falhas por uso.</p>
+                    <ul class="bullets">
+                        <li>Checklist do operador</li>
+                        <li>Boas práticas</li>
+                        <li>Padronização simples</li>
+                    </ul>
+                </article>
+            </div>
+
+            <div class="ctaBar">
+                <div>
+                    <h3>Quer atendimento hoje?</h3>
+                    <p class="muted">Clique e mande modelo + defeito + cidade.</p>
+                </div>
+                <a class="btn btn--primary" id="btnWhatsServices" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Planos (sem preço) -->
+    <section class="section section--alt" id="planos">
+        <div class="container">
+            <div class="section__head">
+                <h2>Planos para empresas</h2>
+                <p class="muted">Sem tabela pública: cada frota tem realidade diferente. Você recebe proposta rápida conforme quantidade e uso.</p>
+            </div>
+
+            <div class="pricing">
+                <article class="priceCard">
+                    <div class="priceCard__tag">Ideal para</div>
+                    <h3>Atendimento avulso</h3>
+                    <p class="muted">Para quem chama quando precisa: diagnóstico, orçamento e execução após aprovação.</p>
+                    <ul class="check">
+                        <li>Visita técnica</li>
+                        <li>Hora técnica por serviço</li>
+                        <li>Peças sob demanda</li>
+                    </ul>
+                    <a class="btn btn--line w100" id="btnWhatsPlan1" href="#" target="_blank" rel="noopener">Solicitar atendimento</a>
+                </article>
+
+                <article class="priceCard priceCard--featured">
+                    <div class="priceCard__tag">Recomendado</div>
+                    <h3>Preventiva mensal</h3>
+                    <p class="muted">Para reduzir paradas: visita programada + checklist + relatório e prioridade.</p>
+                    <ul class="check">
+                        <li>Visita mensal</li>
+                        <li>Checklist e ajustes</li>
+                        <li>Relatório de condições</li>
+                        <li>Prioridade de agenda</li>
+                    </ul>
+                    <a class="btn btn--primary w100" id="btnWhatsPlan2" href="#" target="_blank" rel="noopener">Quero proposta</a>
+                </article>
+
+                <article class="priceCard">
+                    <div class="priceCard__tag">Proteção</div>
+                    <h3>Laudo de compra</h3>
+                    <p class="muted">Antes de comprar usada: avaliação completa e relatório do que precisa fazer.</p>
+                    <ul class="check">
+                        <li>Checklist técnico</li>
+                        <li>Teste funcional</li>
+                        <li>Relatório com recomendações</li>
+                    </ul>
+                    <a class="btn btn--line w100" id="btnWhatsPlan3" href="#" target="_blank" rel="noopener">Agendar laudo</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Processo -->
+    <section class="section" id="processo">
+        <div class="container">
+            <div class="section__head">
+                <h2>Como funciona</h2>
+                <p class="muted">Processo simples e profissional para você ter controle e previsibilidade.</p>
+            </div>
+
+            <div class="steps">
+                <div class="step card">
+                    <div class="step__n">01</div>
+                    <h3>Chamada</h3>
+                    <p class="muted">Você envia modelo, defeito e cidade. Eu retorno confirmando o atendimento.</p>
+                </div>
+                <div class="step card">
+                    <div class="step__n">02</div>
+                    <h3>Diagnóstico</h3>
+                    <p class="muted">Teste no local, identificação da causa e recomendação do serviço.</p>
+                </div>
+                <div class="step card">
+                    <div class="step__n">03</div>
+                    <h3>Aprovação</h3>
+                    <p class="muted">Orçamento e execução somente após sua aprovação (sem surpresa).</p>
+                </div>
+                <div class="step card">
+                    <div class="step__n">04</div>
+                    <h3>Registro</h3>
+                    <p class="muted">Tudo fica documentado em OS e, na preventiva, relatório do mês.</p>
+                </div>
+            </div>
+
+            <div class="ctaBar">
+                <div>
+                    <h3>Quer um plano mensal para sua frota?</h3>
+                    <p class="muted">Me diga quantas empilhadeiras você tem e o tipo (elétrica/combustão).</p>
+                </div>
+                <a class="btn btn--primary" id="btnWhatsProcess" href="#" target="_blank" rel="noopener">Pedir proposta</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prova Social -->
+    <section class="section section--alt" id="depoimentos">
+        <div class="container">
+            <div class="section__head">
+                <h2>Confiança no serviço</h2>
+                <p class="muted">Depois, substitua pelos depoimentos reais dos seus clientes.</p>
+            </div>
+
+            <div class="grid3">
+                <article class="card">
+                    <p class="stars">★★★★★</p>
+                    <p>“Atendimento rápido e muito claro no diagnóstico. Voltou a operar no mesmo dia.”</p>
+                    <p class="muted tiny">— Cliente (exemplo)</p>
+                </article>
+                <article class="card">
+                    <p class="stars">★★★★★</p>
+                    <p>“Preventiva mensal diminuiu muito as paradas. Relatório bem feito.”</p>
+                    <p class="muted tiny">— Cliente (exemplo)</p>
+                </article>
+                <article class="card">
+                    <p class="stars">★★★★★</p>
+                    <p>“Fez o laudo da empilhadeira usada antes da compra. Evitou prejuízo.”</p>
+                    <p class="muted tiny">— Cliente (exemplo)</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section__head">
+                <h2>FAQ</h2>
+                <p class="muted">Dúvidas comuns — isso aumenta sua conversão e passa confiança.</p>
+            </div>
+
+            <div class="faq">
+                <details class="faq__item">
+                    <summary>Atende quais marcas?</summary>
+                    <p class="muted">Multimarcas (elétrica e combustão). Se quiser, você pode listar as principais marcas que mais atende.</p>
+                </details>
+
+                <details class="faq__item">
+                    <summary>Como funciona orçamento e pagamento?</summary>
+                    <p class="muted">Primeiro é feito o diagnóstico. Com o defeito identificado, eu envio orçamento e executo após aprovação.</p>
+                </details>
+
+                <details class="faq__item">
+                    <summary>Você emite OS/relatório?</summary>
+                    <p class="muted">Sim. Atendimento com OS, e na preventiva mensal você recebe relatório do status da empilhadeira.</p>
+                </details>
+
+                <details class="faq__item">
+                    <summary>Atende região?</summary>
+                    <p class="muted">Sim. Maringá e região (ex.: Sarandi, Paiçandu e arredores).</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="section section--alt" id="contato">
+        <div class="container">
+            <div class="section__head">
+                <h2>Solicitar atendimento</h2>
+                <p class="muted">Preencha e envie direto no WhatsApp com mensagem pronta.</p>
+            </div>
+
+            <div class="contact">
+                <form class="card" id="formLead">
+                    <div class="grid2">
+                        <div class="field">
+                            <label>Nome</label>
+                            <input required name="nome" placeholder="Seu nome" />
+                        </div>
+                        <div class="field">
+                            <label>Empresa</label>
+                            <input name="empresa" placeholder="Nome da empresa (opcional)" />
+                        </div>
+                    </div>
+
+                    <div class="grid2">
+                        <div class="field">
+                            <label>Telefone/WhatsApp</label>
+                            <input required name="fone" placeholder="(44) 9xxxx-xxxx" />
+                        </div>
+                        <div class="field">
+                            <label>Cidade</label>
+                            <input name="cidade" placeholder="Maringá / Região" />
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label>Tipo de atendimento</label>
+                        <select required name="tipo">
+    <option value="" selected disabled>Selecione…</option>
+    <option>Emergência (máquina parada)</option>
+    <option>Corretiva (conserto)</option>
+    <option>Preventiva mensal</option>
+    <option>Laudo de compra (usada)</option>
+    <option>Orçamento de peças</option>
+  </select>
+                    </div>
+
+                    <div class="field">
+                        <label>Mensagem</label>
+                        <textarea required name="msg" rows="4" placeholder="Ex: empilhadeira elétrica, não traciona, erro no painel, queda de tensão ao acelerar..."></textarea>
+                    </div>
+
+                    <button class="btn btn--primary w100" type="submit">Enviar no WhatsApp</button>
+                    <p class="tiny muted">Você será redirecionado com a mensagem pronta.</p>
+                </form>
+
+                <div class="card card--glass">
+                    <h3>Primo Tec Empilhadeiras</h3>
+                    <p class="muted">Assistência técnica móvel • Maringá e região</p>
+
+                    <div class="divider"></div>
+
+                    <div class="infoList">
+                        <div class="info">
+                            <span class="info__k">Serviços</span>
+                            <span class="info__v">Emergência, corretiva, preventiva, laudo</span>
+                        </div>
+                        <div class="info">
+                            <span class="info__k">Atendimento</span>
+                            <span class="info__v">No local (móvel)</span>
+                        </div>
+                        <div class="info">
+                            <span class="info__k">Proposta</span>
+                            <span class="info__v">Sob medida para sua frota</span>
+                        </div>
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <a class="btn btn--primary w100" id="btnWhatsContact" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+                    <a class="btn btn--line w100" href="#inicio">Voltar ao topo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div>
+                <strong>Primo Tec Empilhadeiras</strong>
+                <p class="muted tiny">Atendimento móvel • Maringá e região</p>
+            </div>
+
+            <div class="footer__links">
+                <a href="#servicos">Serviços</a>
+                <a href="#planos">Planos</a>
+                <a href="#processo">Processo</a>
+                <a href="#contato">Contato</a>
+            </div>
+
+            <p class="muted tiny">© <span id="year"></span> • Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Whats floating -->
+    <a class="fab" id="fabWhats" href="#" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">💬</a>
+
+    <script src="script.js"></script>
+
+    <!-- LOGO FLUTUANTE (FIXA NA TELA) -->
+    <a class="floating-logo" href="#inicio" aria-label="Voltar ao topo">
+        <img src="PRIMOTEC.png" alt="Primo Tec Empilhadeiras" />
+    </a>
+
+</body>
+
+</html>
